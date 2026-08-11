@@ -21,7 +21,7 @@ from telethon.tl.functions.messages import ImportChatInviteRequest
 # ============================================================
 API_ID = 6
 API_HASH = "eb06d4abfb49dc3eeb1aeb989ae0f581e"
-BOT_TOKEN = "8958079044:AAGuF319LFTe3hQymkw-T4iPFkIPVqA-XVU"
+BOT_TOKEN = "8958079044:AAG-_32kjtqDLbfngkdSEn6MseP1_8Kwyao"
 OWNER_ID = 8345875922
 OWNER_USERNAME = "@UE_SH"
 # ============================================================
